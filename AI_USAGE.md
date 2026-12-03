@@ -2,6 +2,6 @@ I had a general idea for this game, so I described what I wanted the game to be 
 
 At this point I looked through the code that Copilot generated to make sure that it built the game how I described. Everything looked about how I wanted it to.
 
-Then, I had Copilot look through the code that it built and build tests based off of the game code. Again, it built the tests rather quickly, and after another check, everything fell into line how I wanted and all tests passed.
+Then, I had Copilot look through the code that it built and build tests based off of the game code. Again, it built the tests rather quickly, but not the workflow. So, I researched how to build the workflow using ChatGPT. With this knowledge, I was able to successfully build the workflow to run tests. However, the tests failed, so I showed Copilot the error, and it fixed the tests up. After another commit, all the tests passed.
 
 Copilot did a great job of building this very simple game. I had an idea for the game and it successfully brought it to life and built the tests as well. It does a great job of explaining the code and telling you what it built and why. The only thing I would do different next time is continue to build off of the template that Copilot provided, adding more advanced features to the game. This is a very useful tool moving into the future, as a simple game like this would've taken hours to build years ago. Now, ideas can come to life in just minutes.
